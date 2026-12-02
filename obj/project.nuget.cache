@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "zxV89P5F918=",
+  "success": true,
+  "projectFilePath": "D:\\Projects\\Гариев\\TRPO\\structural_patterns_11trpo\\structural_patterns_11trpo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\admin\\.nuget\\packages\\materialdesigncolors\\5.4.0\\materialdesigncolors.5.4.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\materialdesignthemes\\5.4.0\\materialdesignthemes.5.4.0.nupkg.sha512",
+    "C:\\Users\\admin\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.142\\microsoft.xaml.behaviors.wpf.1.1.142.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "structural_patterns_11trpo", "structural_patterns_11trpo.csproj", "{262DF218-EEF6-4E5F-B716-44295E84801D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{262DF218-EEF6-4E5F-B716-44295E84801D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{262DF218-EEF6-4E5F-B716-44295E84801D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{262DF218-EEF6-4E5F-B716-44295E84801D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{262DF218-EEF6-4E5F-B716-44295E84801D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6C40C51-84B2-4E27-AA65-570EA37D0FDC}
+	EndGlobalSection
+EndGlobal
